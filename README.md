@@ -53,13 +53,7 @@ Random Forest achieved the highest reported classification performance among the
 
 Further evaluation on an untouched test set is required before drawing reliable conclusions about generalisation performance.
 
-## Future Improvements
 
-- Apply SMOTE only to the training dataset.
-- Use feature scaling where appropriate.
-- Perform cross-validation and hyperparameter tuning.
-- Examine confusion matrices and class-specific performance.
-- Compare results on an untouched test set.
 
 
 Data Analyst | Python | SQL | Power BI | Machine Learning
